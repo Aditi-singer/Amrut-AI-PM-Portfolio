@@ -24,7 +24,7 @@ This repository holds my AI Product Manager (AI PM) portfolio. It showcases proj
 
 Add your contact details here (email, LinkedIn, GitHub):
 
-- Email: your.email@example.com
+- Email: amrut.dharmadhikari@gmail.com
 - LinkedIn: https://www.linkedin.com/in/yourprofile
 - GitHub: https://github.com/yourusername
 
